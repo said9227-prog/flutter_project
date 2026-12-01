@@ -70,6 +70,9 @@ jobs:
       - name: Resolve dependencies
         run: flutter pub get 2>&1 | tee build-logs/pub-get.log
 
+      - name: Patch Android plugins for AGP 9 (proguard-android.txt)
+        run: python3 tool/patch_android_plugins.py 2>&1 | tee build-logs/patch-plugins.log
+
       - name: Generate launcher icons (optional)
         continue-on-error: true
         run: |
