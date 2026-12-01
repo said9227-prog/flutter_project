@@ -1,0 +1,200 @@
+import '../../domain/entities/entities.dart';
+
+const String _note =
+    'Listed as a pointer to the organisation/publication. The AL-AWNI LAB editorial team has NOT yet verified individual record contents against this source. Verify before clinical or institutional use.';
+
+/// Scientific sources referenced by seed records.
+///
+/// IMPORTANT: every source is marked "Needs Review" because the content was
+/// not machine-verified against the source at build time. URLs point to the
+/// organisation or publication landing page.
+const List<MedicalSource> seedSources = [
+  MedicalSource(
+    id: 'mayo',
+    organization: 'Mayo Clinic Laboratories',
+    sourceName: 'Mayo Clinic Laboratories Test Catalog',
+    documentTitle: 'Test Catalog (specimen requirements, reference values)',
+    url: 'https://www.mayocliniclabs.com/',
+    reviewerNotes: _note,
+  ),
+  MedicalSource(
+    id: 'arup',
+    organization: 'ARUP Laboratories',
+    sourceName: 'ARUP Laboratory Test Directory',
+    documentTitle: 'Laboratory Test Directory',
+    url: 'https://ltd.aruplab.com/',
+    reviewerNotes: _note,
+  ),
+  MedicalSource(
+    id: 'quest',
+    organization: 'Quest Diagnostics',
+    sourceName: 'Quest Diagnostics Test Directory',
+    documentTitle: 'Test Directory',
+    url: 'https://testdirectory.questdiagnostics.com/',
+    reviewerNotes: _note,
+  ),
+  MedicalSource(
+    id: 'labtests',
+    organization: 'AACC (Association for Diagnostics & Laboratory Medicine)',
+    sourceName: 'Lab Tests Online',
+    documentTitle: 'Patient-oriented laboratory test information',
+    url: 'https://labtestsonline.org/',
+    reviewerNotes: _note,
+  ),
+  MedicalSource(
+    id: 'clsi',
+    organization: 'Clinical and Laboratory Standards Institute (CLSI)',
+    sourceName: 'CLSI GP41 and related standards',
+    documentTitle:
+        'GP41 Collection of Diagnostic Venous Blood Specimens; EP28 Defining, Establishing, and Verifying Reference Intervals',
+    url: 'https://clsi.org/',
+    reviewerNotes:
+        '$_note CLSI standards are copyrighted and are not redistributed.',
+  ),
+  MedicalSource(
+    id: 'who_phleb',
+    organization: 'World Health Organization (WHO)',
+    sourceName: 'WHO guidelines on drawing blood',
+    documentTitle: 'WHO guidelines on drawing blood: best practices in phlebotomy',
+    url: 'https://www.who.int/publications/i/item/9789241599221',
+    publicationDate: '2010',
+    reviewerNotes: _note,
+  ),
+  MedicalSource(
+    id: 'who_anemia',
+    organization: 'World Health Organization (WHO)',
+    sourceName: 'WHO hemoglobin thresholds',
+    documentTitle: 'Haemoglobin concentrations for the diagnosis of anaemia and assessment of severity',
+    url: 'https://www.who.int/publications/i/item/WHO-NMH-NHD-MNM-11.1',
+    publicationDate: '2011',
+    reviewerNotes:
+        '$_note WHO has issued newer anaemia guidance; confirm the current version.',
+  ),
+  MedicalSource(
+    id: 'who_semen',
+    organization: 'World Health Organization (WHO)',
+    sourceName: 'WHO semen manual, 6th edition',
+    documentTitle: 'WHO laboratory manual for the examination and processing of human semen',
+    url: 'https://www.who.int/publications/i/item/9789240030787',
+    publicationDate: '2021',
+    reviewerNotes: _note,
+  ),
+  MedicalSource(
+    id: 'who_bmi',
+    organization: 'World Health Organization (WHO)',
+    sourceName: 'WHO BMI classification',
+    documentTitle: 'Body mass index classification for adults',
+    reviewerNotes: '$_note No URL recorded; add the exact WHO page after verification.',
+  ),
+  MedicalSource(
+    id: 'ada',
+    organization: 'American Diabetes Association (ADA)',
+    sourceName: 'Standards of Care in Diabetes',
+    documentTitle: 'Standards of Care in Diabetes - Diagnosis and classification',
+    url: 'https://professional.diabetes.org/standards-of-care',
+    reviewerNotes: '$_note Edition-specific; confirm the current year.',
+  ),
+  MedicalSource(
+    id: 'ncep2001',
+    organization: 'NCEP ATP III',
+    sourceName: 'JAMA 2001;285:2486-2497',
+    documentTitle: 'Executive Summary of the Third Report of the NCEP Expert Panel (ATP III)',
+    url: 'https://doi.org/10.1001/jama.285.19.2486',
+    publicationDate: '2001',
+    reviewerNotes: '$_note Newer lipid guidelines exist; thresholds are historical decision limits.',
+  ),
+  MedicalSource(
+    id: 'inker2021',
+    organization: 'N Engl J Med',
+    sourceName: 'Inker LA et al., 2021',
+    documentTitle: 'New Creatinine- and Cystatin C-Based Equations to Estimate GFR without Race',
+    url: 'https://doi.org/10.1056/NEJMoa2102953',
+    publicationDate: '2021',
+    reviewerNotes: _note,
+  ),
+  MedicalSource(
+    id: 'cockcroft1976',
+    organization: 'Nephron',
+    sourceName: 'Cockcroft DW, Gault MH, 1976',
+    documentTitle: 'Prediction of creatinine clearance from serum creatinine',
+    url: 'https://doi.org/10.1159/000180580',
+    publicationDate: '1976',
+    reviewerNotes: _note,
+  ),
+  MedicalSource(
+    id: 'friedewald1972',
+    organization: 'Clinical Chemistry',
+    sourceName: 'Friedewald WT, Levy RI, Fredrickson DS, 1972',
+    documentTitle:
+        'Estimation of the concentration of low-density lipoprotein cholesterol in plasma, without use of the preparative ultracentrifuge',
+    url: 'https://doi.org/10.1093/clinchem/18.6.499',
+    publicationDate: '1972',
+    reviewerNotes: _note,
+  ),
+  MedicalSource(
+    id: 'payne1973',
+    organization: 'British Medical Journal',
+    sourceName: 'Payne RB et al., 1973',
+    documentTitle: 'Interpretation of serum calcium in patients with abnormal serum proteins',
+    publicationDate: '1973',
+    reviewerNotes: '$_note No URL recorded.',
+  ),
+  MedicalSource(
+    id: 'mentzer1973',
+    organization: 'The Lancet',
+    sourceName: 'Mentzer WC Jr, 1973',
+    documentTitle: 'Differentiation of iron deficiency from thalassaemia trait',
+    publicationDate: '1973',
+    reviewerNotes: '$_note No URL recorded.',
+  ),
+  MedicalSource(
+    id: 'katz1973',
+    organization: 'N Engl J Med',
+    sourceName: 'Katz MA, 1973',
+    documentTitle: 'Hyperglycemia-induced hyponatremia - calculation of expected serum sodium depression',
+    publicationDate: '1973',
+    reviewerNotes: '$_note No URL recorded.',
+  ),
+  MedicalSource(
+    id: 'hillier1999',
+    organization: 'American Journal of Medicine',
+    sourceName: 'Hillier TA et al., 1999',
+    documentTitle: 'Hyponatremia: evaluating the correction factor for hyperglycemia',
+    publicationDate: '1999',
+    reviewerNotes: '$_note No URL recorded.',
+  ),
+  MedicalSource(
+    id: 'endocrine_vitd',
+    organization: 'Endocrine Society',
+    sourceName: 'Holick MF et al., 2011',
+    documentTitle: 'Evaluation, treatment, and prevention of vitamin D deficiency: an Endocrine Society clinical practice guideline',
+    url: 'https://doi.org/10.1210/jc.2011-0385',
+    publicationDate: '2011',
+    reviewerNotes: '$_note Other bodies use different thresholds.',
+  ),
+  MedicalSource(
+    id: 'cff_sweat',
+    organization: 'Cystic Fibrosis Foundation',
+    sourceName: 'CF diagnosis consensus guidelines',
+    documentTitle: 'Diagnosis of cystic fibrosis: consensus guidelines from the Cystic Fibrosis Foundation',
+    publicationDate: '2017',
+    reviewerNotes: '$_note No URL recorded.',
+  ),
+  MedicalSource(
+    id: 'kdigo',
+    organization: 'KDIGO',
+    sourceName: 'KDIGO CKD guideline',
+    documentTitle: 'KDIGO Clinical Practice Guideline for the Evaluation and Management of CKD',
+    url: 'https://kdigo.org/guidelines/ckd-evaluation-and-management/',
+    reviewerNotes: _note,
+  ),
+  MedicalSource(
+    id: 'alawni',
+    organization: 'AL-AWNI LAB editorial team',
+    sourceName: 'AL-AWNI LAB original educational summaries',
+    documentTitle: 'Bundled PDF summaries (generated by tool/generate_pdfs.cjs)',
+    status: VerificationStatus.unverified,
+    reviewerNotes:
+        'Original summaries written for this application. Not peer reviewed. Verify against your laboratory manual.',
+  ),
+];
